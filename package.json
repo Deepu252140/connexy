@@ -1,0 +1,113 @@
+# Connexy — Find Your People
+
+> A modern futuristic professional networking app built with Next.js 14, TypeScript, and Tailwind CSS.
+
+![Connexy](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)
+![Tailwind](https://img.shields.io/badge/Tailwind-3-06B6D4?style=flat-square&logo=tailwindcss)
+
+---
+
+## ✦ Design System
+
+- **Fonts**: Syne (display/headings) + DM Sans (body)
+- **Palette**: Deep void (`#07070d`) · Electric cyan (`#00d4ff`) · Violet (`#8b5cf6`)
+- **UI Pattern**: Glassmorphism · Gradient buttons · Noise overlay · CSS grid background
+- **Motion**: CSS keyframe animations with staggered delays
+
+---
+
+## 📁 Project Structure
+
+```
+connexy/
+├── app/
+│   ├── layout.tsx              # Root layout with Navbar
+│   ├── globals.css             # Design tokens + utility classes
+│   ├── page.tsx                # Home / Hero page
+│   ├── interests/
+│   │   └── page.tsx            # Interest selection (interactive)
+│   ├── discover/
+│   │   └── page.tsx            # People discovery with search/filter
+│   ├── user/[name]/
+│   │   └── page.tsx            # Dynamic user profile
+│   ├── chat/[name]/
+│   │   └── page.tsx            # Real-time-style chat UI
+│   └── profile/
+│       └── page.tsx            # Your own profile (editable bio)
+├── components/
+│   ├── Navbar.tsx              # Fixed navigation with active states
+│   ├── Button.tsx              # Multi-variant button component
+│   ├── InterestTag.tsx         # Animated interest pill
+│   ├── UserCard.tsx            # Glassmorphic user card
+│   ├── ChatBubble.tsx          # Chat message bubble
+│   └── index.ts                # Barrel exports
+├── lib/
+│   └── data.ts                 # Mock users, interests, types
+├── tailwind.config.ts
+├── tsconfig.json
+└── next.config.js
+```
+
+---
+
+## 🚀 Getting Started
+
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Run dev server
+npm run dev
+
+# 3. Open in browser
+open http://localhost:3000
+```
+
+---
+
+## 📄 Pages
+
+| Route | Description |
+|-------|-------------|
+| `/` | Hero landing page |
+| `/interests` | Interest selection with animated toggle |
+| `/discover` | Browse & search people (filter by interest) |
+| `/user/[name]` | Individual user profile |
+| `/chat/[name]` | Chat UI with simulated AI replies |
+| `/profile` | Your profile with editable bio |
+
+---
+
+## 🧩 Components
+
+| Component | Props | Description |
+|-----------|-------|-------------|
+| `<Navbar />` | — | Fixed top nav with active route highlighting |
+| `<Button />` | `variant`, `size`, `fullWidth` | Primary / Ghost / Outline / Danger |
+| `<InterestTag />` | `label`, `emoji`, `active`, `onClick` | Animated interest pill |
+| `<UserCard />` | `user`, `delay` | Glassmorphic profile card with animations |
+| `<ChatBubble />` | `message`, `userName`, `userAvatar` | Chat message with sender styling |
+
+---
+
+## ✨ Features
+
+- **Glassmorphism** — translucent frosted panels with blur
+- **Gradient text & buttons** — cyan → violet gradients throughout
+- **Staggered animations** — cards and sections fade up with delays
+- **Typing indicator** — animated dots simulate real responses
+- **Live search** — instant filtering on the Discover page
+- **Editable profile** — inline bio editing
+- **Dark-first** — designed beautifully in dark mode
+- **Mobile-responsive** — bottom nav on mobile, sidebar on desktop
+
+---
+
+## 🛠 Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS + custom CSS variables
+- **Icons**: Lucide React
+- **Fonts**: Google Fonts (Syne + DM Sans)
